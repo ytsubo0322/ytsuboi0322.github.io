@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ytsuboi0322 | Security Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="scanlines"></div>
+    <div class="container">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="nav-brand">
+                <span class="glitch" data-text="ytsuboi0322">ytsuboi0322</span>
+                <span class="cursor"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">HOME</a></li>
+                <li><a href="#about" class="nav-link">ABOUT</a></li>
+                <li><a href="#skills" class="nav-link">SKILLS</a></li>
+                <li><a href="#projects" class="nav-link">PROJECTS</a></li>
+                <li><a href="#contact" class="nav-link">CONTACT</a></li>
+            </ul>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="terminal-window">
+                    <div class="terminal-header">
+                        <span class="terminal-button close"></span>
+                        <span class="terminal-button minimize"></span>
+                        <span class="terminal-button maximize"></span>
+                        <span class="terminal-title">SECURITY_TERMINAL.exe</span>
+                    </div>
+                    <div class="terminal-body">
+                        <div class="terminal-line">$ whoami</div>
+                        <div class="terminal-line"><span class="text-neon-cyan">ytsuboi0322</span></div>
+                        <div class="terminal-line">$ pwd</div>
+                        <div class="terminal-line"><span class="text-neon-green">/home/security/portfolio</span></div>
+                        <div class="terminal-line">$ cat profile.txt</div>
+                        <div class="terminal-line typing">Security Researcher | Developer | Bug Hunter</div>
+                        <div class="terminal-line typing" style="animation-delay: 0.5s">Building secure systems, breaking them better.</div>
+                        <div class="terminal-line typing" style="animation-delay: 1s"><span class="cursor-blink"></span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-bg">
+                <div class="grid-background"></div>
+                <div class="animated-shapes">
+                    <div class="shape shape-1"></div>
+                    <div class="shape shape-2"></div>
+                    <div class="shape shape-3"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <h2 class="section-title"><span class="bracket">[</span>ABOUT<span class="bracket">]</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>セキュリティエンジニア、開発者、そしてバグハンターとして、安全で堅牢なシステムの構築と改善に取り組んでいます。</p>
+                    <p>脆弱性分析、ペネトレーションテスト、セキュアコーディングの実践を通じて、デジタル世界の防御線を強化することが目標です。</p>
+                    <p class="bio-highlight">常に学習、常に挑戦、常に進化。</p>
+                </div>
+                <div class="security-badge">
+                    <div class="badge-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="badge-info">
+                        <h3>Security Mindset</h3>
+                        <p>Thinking like an attacker,<br>Building like a defender</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <h2 class="section-title"><span class="bracket">[</span>SKILLS<span class="bracket">]</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-lock"></i></div>
+                    <h3>Security</h3>
+                    <ul class="skill-tags">
+                        <li>Penetration Testing</li>
+                        <li>Vulnerability Assessment</li>
+                        <li>OWASP Top 10</li>
+                        <li>Cryptography</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-code"></i></div>
+                    <h3>Development</h3>
+                    <ul class="skill-tags">
+                        <li>Python</li>
+                        <li>JavaScript/TypeScript</li>
+                        <li>Java</li>
+                        <li>C/C++</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-network-wired"></i></div>
+                    <h3>Tools & Platforms</h3>
+                    <ul class="skill-tags">
+                        <li>Burp Suite</li>
+                        <li>Wireshark</li>
+                        <li>Metasploit</li>
+                        <li>Docker/Kubernetes</li>
+                    </ul>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h3>Database & Infrastructure</h3>
+                    <ul class="skill-tags">
+                        <li>SQL/NoSQL</li>
+                        <li>AWS/GCP</li>
+                        <li>Linux Administration</li>
+                        <li>CI/CD Pipelines</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <h2 class="section-title"><span class="bracket">[</span>PROJECTS<span class="bracket">]</span></h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-status"><span class="status-active">●</span> ACTIVE</div>
+                    <h3>Security Audit Framework</h3>
+                    <p>企業向けセキュリティ監査自動化ツール。複数のシステムを対象に脆弱性スキャンを実施し、リスク評価レポートを生成します。</p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Security</span>
+                        <span class="tag">Automation</span>
+                    </div>
+                    <a href="#" class="project-link">View Project <i class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-status"><span class="status-completed">●</span> COMPLETED</div>
+                    <h3>Web Application Firewall</h3>
+                    <p>AIを使用したWAF。SQLインジェクション、XSS、CSRF などの一般的な web 攻撃をリアルタイムで検出・ブロックします。</p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Machine Learning</span>
+                        <span class="tag">Web Security</span>
+                    </div>
+                    <a href="#" class="project-link">View Project <i class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-status"><span class="status-active">●</span> ACTIVE</div>
+                    <h3>Cryptographic Library</h3>
+                    <p>安全で効率的な暗号化ライブラリ。エンタープライズアプリケーション向けの暗号化・復号化機能を提供します。</p>
+                    <div class="project-tags">
+                        <span class="tag">C++</span>
+                        <span class="tag">Cryptography</span>
+                        <span class="tag">Performance</span>
+                    </div>
+                    <a href="#" class="project-link">View Project <i class="fas fa-external-link-alt"></i></a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-status"><span class="status-active">●</span> ACTIVE</div>
+                    <h3>Threat Intelligence Dashboard</h3>
+                    <p>リアルタイム脅威情報を可視化するダッシュボード。セキュリティイベントの監視と分析を効率化します。</p>
+                    <div class="project-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Visualization</span>
+                    </div>
+                    <a href="#" class="project-link">View Project <i class="fas fa-external-link-alt"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <h2 class="section-title"><span class="bracket">[</span>CONTACT<span class="bracket">]</span></h2>
+            <div class="contact-content">
+                <p class="contact-intro">Let's connect and build secure systems together.</p>
+                <div class="contact-links">
+                    <a href="https://github.com/ytsuboi0322" class="contact-link" target="_blank">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://twitter.com" class="contact-link" target="_blank">
+                        <i class="fab fa-twitter"></i>
+                        <span>Twitter</span>
+                    </a>
+                    <a href="https://linkedin.com" class="contact-link" target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="mailto:ytsuboi0322@example.com" class="contact-link">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>$ echo "Security is not a product, but a process."</p>
+                <p class="footer-year">© 2024-2025 ytsuboi0322. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
