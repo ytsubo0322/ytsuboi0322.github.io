@@ -1,131 +1,131 @@
 # 🔒 Security Portfolio - ytsuboi0322
 
-A cybersecurity-themed portfolio website showcasing security research, development expertise, and bug hunting skills.
+サイバーセキュリティをテーマにしたポートフォリオウェブサイト。セキュリティリサーチ、開発スキル、バグハンティングの成果を紹介します。
 
-## 🌐 Live Demo
+## 🌐 ポートフォリオを見る
 
-Visit your portfolio at: **https://ytsuboi0322.github.io**
+**https://ytsuboi0322.github.io**
 
-## ✨ Features
+## ✨ 主な特徴
 
-- **Cyber-Aesthetic Design**: Terminal window interface, neon colors, scanlines effect
-- **Responsive Layout**: Works seamlessly on desktop, tablet, and mobile
-- **Smooth Navigation**: Smooth scroll with active section tracking
-- **Interactive Elements**: Glitch effects, hover animations, terminal animations
-- **Terminal Simulation**: Authentic terminal window with typing effect
-- **Easter Egg**: Secret Konami code activation 🎮
+- **サイバー風デザイン**: ターミナルウィンドウインターフェース、ネオン色、スキャンライン効果
+- **レスポンシブレイアウト**: デスクトップ、タブレット、モバイルで完全対応
+- **スムーズナビゲーション**: スムーズスクロールとアクティブセクション追跡
+- **インタラクティブ要素**: グリッチエフェクト、ホバーアニメーション、ターミナルアニメーション
+- **ターミナルシミュレーション**: リアルなターミナルウィンドウとタイピングエフェクト
+- **イースターエッグ**: シークレット Konami コード起動 🎮
 
-## 🛠 Tech Stack
+## 🛠 使用技術
 
-- **HTML5**: Semantic markup
-- **CSS3**: Advanced animations, gradients, glassmorphism
-- **JavaScript**: Vanilla JS for interactivity
-- **Font Awesome**: Icon library
+- **HTML5**: セマンティックマークアップ
+- **CSS3**: 高度なアニメーション、グラデーション、ガラスモーフィズム
+- **JavaScript**: バニラJS でのインタラクティブ実装
+- **Font Awesome**: アイコンライブラリ
 
-## 📁 Project Structure
+## 📁 プロジェクト構成
 
 ```
 .
-├── index.html       # Main portfolio page
-├── styles.css       # Styling and animations
-├── script.js        # Interactive functionality
-└── README.md        # This file
+├── index.html       # メインポートフォリオページ
+├── styles.css       # スタイルとアニメーション
+├── script.js        # インタラクティブ機能
+└── README.md        # このファイル
 ```
 
-## 🎨 Color Scheme
+## 🎨 カラースキーム
 
-- **Primary (Neon Green)**: `#00ff88`
-- **Secondary (Neon Cyan)**: `#00d4ff`
-- **Accent (Neon Pink)**: `#ff006e`
-- **Background Dark**: `#0a0e27`
-- **Background Darker**: `#050811`
+- **プライマリ（ネオングリーン）**: `#00ff88`
+- **セカンダリ（ネオンシアン）**: `#00d4ff`
+- **アクセント（ネオンピンク）**: `#ff006e`
+- **背景（ダーク）**: `#0a0e27`
+- **背景（ダーカー）**: `#050811`
 
-## 🚀 Getting Started
+## 🚀 はじめ方
 
-### Local Development
+### ローカル開発環境での起動
 
-1. Clone the repository:
+1. リポジトリをクローン:
 ```bash
 git clone https://github.com/ytsuboi0322/ytsuboi0322.github.io.git
 cd ytsuboi0322.github.io
 ```
 
-2. Open `index.html` in your browser or use a local server:
+2. ブラウザで `index.html` を開くか、ローカルサーバーを使用:
 ```bash
-# Using Python
+# Python を使用する場合
 python3 -m http.server 8000
 
-# Using Node.js (if http-server is installed)
+# Node.js を使用する場合（http-server がインストール済みの場合）
 npx http-server
 ```
 
-3. Visit `http://localhost:8000`
+3. `http://localhost:8000` にアクセス
 
-### Deployment
+### デプロイ
 
-The site is automatically deployed to GitHub Pages when you push to the `master` branch.
+`master` ブランチにプッシュすると、自動的に GitHub Pages にデプロイされます。
 
-## 🔧 Customization
+## 🔧 カスタマイズ方法
 
-### Add New Projects
+### 新しいプロジェクトを追加
 
-Edit the **Projects Section** in `index.html`:
+`index.html` の **Projects セクション**を編集:
 
 ```html
 <div class="project-card">
     <div class="project-status"><span class="status-active">●</span> ACTIVE</div>
-    <h3>Your Project Name</h3>
-    <p>Project description goes here...</p>
+    <h3>プロジェクト名</h3>
+    <p>プロジェクトの説明をここに記入...</p>
     <div class="project-tags">
-        <span class="tag">Technology</span>
+        <span class="tag">技術</span>
     </div>
     <a href="#" class="project-link">View Project <i class="fas fa-external-link-alt"></i></a>
 </div>
 ```
 
-### Update Skills
+### スキルを更新
 
-Modify the **Skills Section** in `index.html` to add or remove skills.
+`index.html` の **Skills セクション**を修正して、スキルを追加または削除。
 
-### Change Color Scheme
+### カラースキームを変更
 
-Update CSS variables in `styles.css`:
+`styles.css` の CSS 変数を更新:
 
 ```css
 :root {
     --primary-color: #00ff88;
     --secondary-color: #00d4ff;
     --accent-color: #ff006e;
-    /* ... other variables ... */
+    /* ... その他の変数 ... */
 }
 ```
 
-## 📱 Responsive Breakpoints
+## 📱 レスポンシブブレークポイント
 
-- **Desktop**: 1024px and up
-- **Tablet**: 768px - 1023px
-- **Mobile**: Below 768px
+- **デスクトップ**: 1024px 以上
+- **タブレット**: 768px - 1023px
+- **モバイル**: 768px 未満
 
-## 🎮 Easter Egg
+## 🎮 イースターエッグ
 
-Try the Konami code: ⬆️ ⬆️ ⬇️ ⬇️ ⬅️ ➡️ ⬅️ ➡️ B A
+Konami コードを入力してみてください: ⬆️ ⬆️ ⬇️ ⬇️ ⬅️ ➡️ ⬅️ ➡️ B A
 
-## 🔐 Security Notes
+## 🔐 セキュリティに関する注意
 
-This portfolio demonstrates front-end security best practices:
-- No sensitive information in client-side code
-- Secure external links with proper attributes
-- Content Security Policy friendly
+このポートフォリオはフロントエンドセキュリティのベストプラクティスを実装しています:
+- クライアント側に機密情報なし
+- 外部リンクの安全な実装
+- Content Security Policy 対応
 
-## 📄 License
+## 📄 ライセンス
 
-MIT License - Feel free to use this template for your own portfolio!
+MIT ライセンス - 自分のポートフォリオを作成する際に、自由にこのテンプレートを使用できます。
 
-## 🤝 Connect
+## 🤝 連絡先
 
 - **GitHub**: [@ytsuboi0322](https://github.com/ytsuboi0322)
 - **Email**: ytsuboi0322@example.com
 
 ---
 
-**Built with** 🔒 security mindset and 💻 passion for coding
+**Built with** 🔒 セキュリティマインド と 💻 コーディング愛
